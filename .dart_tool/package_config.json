@@ -3,15 +3,15 @@
   "packages": [
     {
       "name": "_fe_analyzer_shared",
-      "rootUri": "file:///C:/Users/El-Swefy/AppData/Local/Pub/Cache/hosted/pub.dev/_fe_analyzer_shared-100.0.0",
+      "rootUri": "file:///C:/Users/El-Swefy/AppData/Local/Pub/Cache/hosted/pub.dev/_fe_analyzer_shared-111.0.0",
       "packageUri": "lib/",
-      "languageVersion": "3.11"
+      "languageVersion": "3.13"
     },
     {
       "name": "analyzer",
-      "rootUri": "file:///C:/Users/El-Swefy/AppData/Local/Pub/Cache/hosted/pub.dev/analyzer-13.0.0",
+      "rootUri": "file:///C:/Users/El-Swefy/AppData/Local/Pub/Cache/hosted/pub.dev/analyzer-14.7.0",
       "packageUri": "lib/",
-      "languageVersion": "3.9"
+      "languageVersion": "3.13"
     },
     {
       "name": "ansi_styles",
@@ -39,13 +39,13 @@
     },
     {
       "name": "build",
-      "rootUri": "file:///C:/Users/El-Swefy/AppData/Local/Pub/Cache/hosted/pub.dev/build-4.0.7",
+      "rootUri": "file:///C:/Users/El-Swefy/AppData/Local/Pub/Cache/hosted/pub.dev/build-5.0.0",
       "packageUri": "lib/",
-      "languageVersion": "3.8"
+      "languageVersion": "3.11"
     },
     {
       "name": "build_config",
-      "rootUri": "file:///C:/Users/El-Swefy/AppData/Local/Pub/Cache/hosted/pub.dev/build_config-1.3.2",
+      "rootUri": "file:///C:/Users/El-Swefy/AppData/Local/Pub/Cache/hosted/pub.dev/build_config-1.4.0",
       "packageUri": "lib/",
       "languageVersion": "3.8"
     },
@@ -57,15 +57,15 @@
     },
     {
       "name": "build_runner",
-      "rootUri": "file:///C:/Users/El-Swefy/AppData/Local/Pub/Cache/hosted/pub.dev/build_runner-2.15.1",
+      "rootUri": "file:///C:/Users/El-Swefy/AppData/Local/Pub/Cache/hosted/pub.dev/build_runner-2.17.1",
       "packageUri": "lib/",
-      "languageVersion": "3.8"
+      "languageVersion": "3.11"
     },
     {
       "name": "build_test",
-      "rootUri": "file:///C:/Users/El-Swefy/AppData/Local/Pub/Cache/hosted/pub.dev/build_test-3.5.16",
+      "rootUri": "file:///C:/Users/El-Swefy/AppData/Local/Pub/Cache/hosted/pub.dev/build_test-3.5.23",
       "packageUri": "lib/",
-      "languageVersion": "3.8"
+      "languageVersion": "3.11"
     },
     {
       "name": "built_collection",
@@ -105,7 +105,7 @@
     },
     {
       "name": "cli_launcher",
-      "rootUri": "file:///C:/Users/El-Swefy/AppData/Local/Pub/Cache/hosted/pub.dev/cli_launcher-0.3.3+2",
+      "rootUri": "file:///C:/Users/El-Swefy/AppData/Local/Pub/Cache/hosted/pub.dev/cli_launcher-0.3.4+1",
       "packageUri": "lib/",
       "languageVersion": "3.8"
     },
@@ -123,9 +123,9 @@
     },
     {
       "name": "code_builder",
-      "rootUri": "file:///C:/Users/El-Swefy/AppData/Local/Pub/Cache/hosted/pub.dev/code_builder-4.11.1",
+      "rootUri": "file:///C:/Users/El-Swefy/AppData/Local/Pub/Cache/hosted/pub.dev/code_builder-4.13.0",
       "packageUri": "lib/",
-      "languageVersion": "3.7"
+      "languageVersion": "3.10"
     },
     {
       "name": "collection",
@@ -135,9 +135,9 @@
     },
     {
       "name": "conventional_commit",
-      "rootUri": "file:///C:/Users/El-Swefy/AppData/Local/Pub/Cache/hosted/pub.dev/conventional_commit-0.6.1+1",
+      "rootUri": "file:///C:/Users/El-Swefy/AppData/Local/Pub/Cache/hosted/pub.dev/conventional_commit-1.0.0",
       "packageUri": "lib/",
-      "languageVersion": "3.8"
+      "languageVersion": "3.9"
     },
     {
       "name": "convert",
@@ -171,13 +171,13 @@
     },
     {
       "name": "dart_style",
-      "rootUri": "file:///C:/Users/El-Swefy/AppData/Local/Pub/Cache/hosted/pub.dev/dart_style-3.1.9",
+      "rootUri": "file:///C:/Users/El-Swefy/AppData/Local/Pub/Cache/hosted/pub.dev/dart_style-3.1.14",
       "packageUri": "lib/",
-      "languageVersion": "3.10"
+      "languageVersion": "3.11"
     },
     {
       "name": "equatable",
-      "rootUri": "file:///C:/Users/El-Swefy/AppData/Local/Pub/Cache/hosted/pub.dev/equatable-2.1.0",
+      "rootUri": "file:///C:/Users/El-Swefy/AppData/Local/Pub/Cache/hosted/pub.dev/equatable-3.0.0",
       "packageUri": "lib/",
       "languageVersion": "3.0"
     },
@@ -203,7 +203,7 @@
       "name": "flutter",
       "rootUri": "file:///C:/src/flutter/packages/flutter",
       "packageUri": "lib/",
-      "languageVersion": "3.11"
+      "languageVersion": "3.13"
     },
     {
       "name": "frontend_server_client",
@@ -213,7 +213,7 @@
     },
     {
       "name": "glob",
-      "rootUri": "file:///C:/Users/El-Swefy/AppData/Local/Pub/Cache/hosted/pub.dev/glob-2.1.3",
+      "rootUri": "file:///C:/Users/El-Swefy/AppData/Local/Pub/Cache/hosted/pub.dev/glob-2.2.0",
       "packageUri": "lib/",
       "languageVersion": "3.3"
     },
@@ -272,6 +272,12 @@
       "languageVersion": "3.8"
     },
     {
+      "name": "listen",
+      "rootUri": "file:///C:/Users/El-Swefy/AppData/Local/Pub/Cache/hosted/pub.dev/listen-1.0.1",
+      "packageUri": "lib/",
+      "languageVersion": "3.10"
+    },
+    {
       "name": "logging",
       "rootUri": "file:///C:/Users/El-Swefy/AppData/Local/Pub/Cache/hosted/pub.dev/logging-1.3.0",
       "packageUri": "lib/",
@@ -291,7 +297,7 @@
     },
     {
       "name": "melos",
-      "rootUri": "file:///C:/Users/El-Swefy/AppData/Local/Pub/Cache/hosted/pub.dev/melos-8.2.2",
+      "rootUri": "file:///C:/Users/El-Swefy/AppData/Local/Pub/Cache/hosted/pub.dev/melos-8.10.2",
       "packageUri": "lib/",
       "languageVersion": "3.9"
     },
@@ -375,9 +381,9 @@
     },
     {
       "name": "pubspec_parse",
-      "rootUri": "file:///C:/Users/El-Swefy/AppData/Local/Pub/Cache/hosted/pub.dev/pubspec_parse-1.5.0",
+      "rootUri": "file:///C:/Users/El-Swefy/AppData/Local/Pub/Cache/hosted/pub.dev/pubspec_parse-1.7.0",
       "packageUri": "lib/",
-      "languageVersion": "3.6"
+      "languageVersion": "3.8"
     },
     {
       "name": "recase",
@@ -413,13 +419,13 @@
       "name": "sky_engine",
       "rootUri": "file:///C:/src/flutter/bin/cache/pkg/sky_engine",
       "packageUri": "lib/",
-      "languageVersion": "3.11"
+      "languageVersion": "3.13"
     },
     {
       "name": "source_gen",
-      "rootUri": "file:///C:/Users/El-Swefy/AppData/Local/Pub/Cache/hosted/pub.dev/source_gen-4.2.4",
+      "rootUri": "file:///C:/Users/El-Swefy/AppData/Local/Pub/Cache/hosted/pub.dev/source_gen-4.3.1",
       "packageUri": "lib/",
-      "languageVersion": "3.9"
+      "languageVersion": "3.11"
     },
     {
       "name": "source_map_stack_trace",
@@ -471,19 +477,19 @@
     },
     {
       "name": "test",
-      "rootUri": "file:///C:/Users/El-Swefy/AppData/Local/Pub/Cache/hosted/pub.dev/test-1.31.2",
+      "rootUri": "file:///C:/Users/El-Swefy/AppData/Local/Pub/Cache/hosted/pub.dev/test-1.33.0",
       "packageUri": "lib/",
       "languageVersion": "3.11"
     },
     {
       "name": "test_api",
-      "rootUri": "file:///C:/Users/El-Swefy/AppData/Local/Pub/Cache/hosted/pub.dev/test_api-0.7.13",
+      "rootUri": "file:///C:/Users/El-Swefy/AppData/Local/Pub/Cache/hosted/pub.dev/test_api-0.7.15",
       "packageUri": "lib/",
       "languageVersion": "3.11"
     },
     {
       "name": "test_core",
-      "rootUri": "file:///C:/Users/El-Swefy/AppData/Local/Pub/Cache/hosted/pub.dev/test_core-0.6.19",
+      "rootUri": "file:///C:/Users/El-Swefy/AppData/Local/Pub/Cache/hosted/pub.dev/test_core-0.6.21",
       "packageUri": "lib/",
       "languageVersion": "3.11"
     },
@@ -543,7 +549,7 @@
     },
     {
       "name": "yaml",
-      "rootUri": "file:///C:/Users/El-Swefy/AppData/Local/Pub/Cache/hosted/pub.dev/yaml-3.1.3",
+      "rootUri": "file:///C:/Users/El-Swefy/AppData/Local/Pub/Cache/hosted/pub.dev/yaml-3.1.4",
       "packageUri": "lib/",
       "languageVersion": "3.4"
     },
@@ -585,8 +591,8 @@
     }
   ],
   "generator": "pub",
-  "generatorVersion": "3.13.5",
+  "generatorVersion": "3.14.0",
   "flutterRoot": "file:///C:/src/flutter",
-  "flutterVersion": "3.47.7",
+  "flutterVersion": "3.50.1",
   "pubCache": "file:///C:/Users/El-Swefy/AppData/Local/Pub/Cache"
 }

@@ -17,7 +17,7 @@
     },
     {
       "name": "gsheet_localization",
-      "version": "7.0.1",
+      "version": "7.0.2",
       "dependencies": [
         "intl",
         "meta",
@@ -27,7 +27,7 @@
     },
     {
       "name": "gsheet_localization_generator",
-      "version": "7.0.1",
+      "version": "7.0.2",
       "dependencies": [
         "analyzer",
         "build",
@@ -54,7 +54,7 @@
     },
     {
       "name": "localization_builder",
-      "version": "7.0.1",
+      "version": "7.0.2",
       "dependencies": [
         "collection",
         "dart_style",
@@ -73,7 +73,7 @@
     },
     {
       "name": "template_string",
-      "version": "7.0.1",
+      "version": "7.0.2",
       "dependencies": [
         "intl",
         "meta"
@@ -83,8 +83,60 @@
       ]
     },
     {
+      "name": "glob",
+      "version": "2.2.0",
+      "dependencies": [
+        "async",
+        "collection",
+        "file",
+        "path",
+        "string_scanner"
+      ]
+    },
+    {
+      "name": "source_gen",
+      "version": "4.3.1",
+      "dependencies": [
+        "analyzer",
+        "async",
+        "build",
+        "dart_style",
+        "glob",
+        "path",
+        "pub_semver",
+        "source_span",
+        "yaml"
+      ]
+    },
+    {
+      "name": "http",
+      "version": "1.6.0",
+      "dependencies": [
+        "async",
+        "http_parser",
+        "meta",
+        "web"
+      ]
+    },
+    {
+      "name": "csv",
+      "version": "8.0.0",
+      "dependencies": []
+    },
+    {
+      "name": "code_builder",
+      "version": "4.13.0",
+      "dependencies": [
+        "built_collection",
+        "built_value",
+        "collection",
+        "matcher",
+        "meta"
+      ]
+    },
+    {
       "name": "melos",
-      "version": "8.2.2",
+      "version": "8.10.2",
       "dependencies": [
         "ansi_styles",
         "args",
@@ -93,6 +145,7 @@
         "cli_util",
         "collection",
         "conventional_commit",
+        "crypto",
         "file",
         "glob",
         "graphs",
@@ -118,6 +171,11 @@
       "dependencies": []
     },
     {
+      "name": "meta",
+      "version": "1.19.0",
+      "dependencies": []
+    },
+    {
       "name": "intl",
       "version": "0.20.3",
       "dependencies": [
@@ -128,7 +186,7 @@
     },
     {
       "name": "test",
-      "version": "1.31.2",
+      "version": "1.33.0",
       "dependencies": [
         "analyzer",
         "async",
@@ -159,7 +217,7 @@
     },
     {
       "name": "yaml",
-      "version": "3.1.3",
+      "version": "3.1.4",
       "dependencies": [
         "collection",
         "source_span",
@@ -178,24 +236,10 @@
     },
     {
       "name": "equatable",
-      "version": "2.1.0",
+      "version": "3.0.0",
       "dependencies": [
         "collection",
         "meta"
-      ]
-    },
-    {
-      "name": "dart_style",
-      "version": "3.1.9",
-      "dependencies": [
-        "analyzer",
-        "args",
-        "collection",
-        "package_config",
-        "path",
-        "pub_semver",
-        "source_span",
-        "yaml"
       ]
     },
     {
@@ -209,6 +253,7 @@
       "dependencies": [
         "characters",
         "collection",
+        "listen",
         "material_color_utilities",
         "meta",
         "sky_engine",
@@ -217,7 +262,7 @@
     },
     {
       "name": "build_test",
-      "version": "3.5.16",
+      "version": "3.5.23",
       "dependencies": [
         "build",
         "build_config",
@@ -238,7 +283,7 @@
     },
     {
       "name": "build_runner",
-      "version": "2.15.1",
+      "version": "2.17.1",
       "dependencies": [
         "analyzer",
         "args",
@@ -273,60 +318,8 @@
       ]
     },
     {
-      "name": "glob",
-      "version": "2.1.3",
-      "dependencies": [
-        "async",
-        "collection",
-        "file",
-        "path",
-        "string_scanner"
-      ]
-    },
-    {
-      "name": "source_gen",
-      "version": "4.2.4",
-      "dependencies": [
-        "analyzer",
-        "async",
-        "build",
-        "dart_style",
-        "glob",
-        "path",
-        "pub_semver",
-        "source_span",
-        "yaml"
-      ]
-    },
-    {
-      "name": "http",
-      "version": "1.6.0",
-      "dependencies": [
-        "async",
-        "http_parser",
-        "meta",
-        "web"
-      ]
-    },
-    {
-      "name": "csv",
-      "version": "8.0.0",
-      "dependencies": []
-    },
-    {
-      "name": "code_builder",
-      "version": "4.11.1",
-      "dependencies": [
-        "built_collection",
-        "built_value",
-        "collection",
-        "matcher",
-        "meta"
-      ]
-    },
-    {
       "name": "build",
-      "version": "4.0.7",
+      "version": "5.0.0",
       "dependencies": [
         "analyzer",
         "crypto",
@@ -337,22 +330,89 @@
       ]
     },
     {
-      "name": "analyzer",
-      "version": "13.0.0",
+      "name": "string_scanner",
+      "version": "1.4.1",
       "dependencies": [
-        "_fe_analyzer_shared",
-        "collection",
-        "convert",
-        "crypto",
-        "glob",
-        "meta",
-        "package_config",
-        "path",
-        "pub_semver",
-        "source_span",
-        "watcher",
-        "yaml"
+        "source_span"
       ]
+    },
+    {
+      "name": "path",
+      "version": "1.9.1",
+      "dependencies": []
+    },
+    {
+      "name": "file",
+      "version": "7.0.1",
+      "dependencies": [
+        "meta",
+        "path"
+      ]
+    },
+    {
+      "name": "async",
+      "version": "2.13.1",
+      "dependencies": [
+        "collection",
+        "meta"
+      ]
+    },
+    {
+      "name": "source_span",
+      "version": "1.10.2",
+      "dependencies": [
+        "collection",
+        "path",
+        "term_glyph"
+      ]
+    },
+    {
+      "name": "pub_semver",
+      "version": "2.2.0",
+      "dependencies": [
+        "collection"
+      ]
+    },
+    {
+      "name": "web",
+      "version": "1.1.1",
+      "dependencies": []
+    },
+    {
+      "name": "http_parser",
+      "version": "4.1.2",
+      "dependencies": [
+        "collection",
+        "source_span",
+        "string_scanner",
+        "typed_data"
+      ]
+    },
+    {
+      "name": "matcher",
+      "version": "0.12.20",
+      "dependencies": [
+        "async",
+        "meta",
+        "stack_trace",
+        "term_glyph",
+        "test_api"
+      ]
+    },
+    {
+      "name": "built_value",
+      "version": "8.12.6",
+      "dependencies": [
+        "built_collection",
+        "collection",
+        "fixnum",
+        "meta"
+      ]
+    },
+    {
+      "name": "built_collection",
+      "version": "5.1.1",
+      "dependencies": []
     },
     {
       "name": "yaml_edit",
@@ -374,15 +434,8 @@
       ]
     },
     {
-      "name": "string_scanner",
-      "version": "1.4.1",
-      "dependencies": [
-        "source_span"
-      ]
-    },
-    {
       "name": "pubspec_parse",
-      "version": "1.5.0",
+      "version": "1.7.0",
       "dependencies": [
         "checked_yaml",
         "collection",
@@ -399,13 +452,6 @@
         "json_annotation",
         "process",
         "pub_semver"
-      ]
-    },
-    {
-      "name": "pub_semver",
-      "version": "2.2.0",
-      "dependencies": [
-        "collection"
       ]
     },
     {
@@ -430,11 +476,6 @@
       "dependencies": []
     },
     {
-      "name": "path",
-      "version": "1.9.1",
-      "dependencies": []
-    },
-    {
       "name": "mustache_template",
       "version": "2.0.5",
       "dependencies": []
@@ -447,16 +488,15 @@
       ]
     },
     {
-      "name": "file",
-      "version": "7.0.1",
+      "name": "crypto",
+      "version": "3.0.7",
       "dependencies": [
-        "meta",
-        "path"
+        "typed_data"
       ]
     },
     {
       "name": "conventional_commit",
-      "version": "0.6.1+1",
+      "version": "1.0.0",
       "dependencies": []
     },
     {
@@ -466,22 +506,6 @@
         "ffi",
         "meta",
         "path"
-      ]
-    },
-    {
-      "name": "cli_launcher",
-      "version": "0.3.3+2",
-      "dependencies": [
-        "path",
-        "yaml"
-      ]
-    },
-    {
-      "name": "async",
-      "version": "2.13.1",
-      "dependencies": [
-        "collection",
-        "meta"
       ]
     },
     {
@@ -526,7 +550,7 @@
     },
     {
       "name": "test_core",
-      "version": "0.6.19",
+      "version": "0.6.21",
       "dependencies": [
         "analyzer",
         "args",
@@ -553,7 +577,7 @@
     },
     {
       "name": "test_api",
-      "version": "0.7.13",
+      "version": "0.7.15",
       "dependencies": [
         "async",
         "boolean_selector",
@@ -578,15 +602,6 @@
       "version": "1.12.1",
       "dependencies": [
         "path"
-      ]
-    },
-    {
-      "name": "source_span",
-      "version": "1.10.2",
-      "dependencies": [
-        "collection",
-        "path",
-        "term_glyph"
       ]
     },
     {
@@ -643,17 +658,6 @@
       "dependencies": []
     },
     {
-      "name": "matcher",
-      "version": "0.12.20",
-      "dependencies": [
-        "async",
-        "meta",
-        "stack_trace",
-        "term_glyph",
-        "test_api"
-      ]
-    },
-    {
       "name": "io",
       "version": "1.0.5",
       "dependencies": [
@@ -700,10 +704,22 @@
       "dependencies": []
     },
     {
+      "name": "vector_math",
+      "version": "2.4.3",
+      "dependencies": []
+    },
+    {
       "name": "material_color_utilities",
       "version": "0.13.0",
       "dependencies": [
         "collection"
+      ]
+    },
+    {
+      "name": "listen",
+      "version": "1.0.1",
+      "dependencies": [
+        "meta"
       ]
     },
     {
@@ -733,20 +749,8 @@
       ]
     },
     {
-      "name": "crypto",
-      "version": "3.0.7",
-      "dependencies": [
-        "typed_data"
-      ]
-    },
-    {
-      "name": "built_collection",
-      "version": "5.1.1",
-      "dependencies": []
-    },
-    {
       "name": "build_config",
-      "version": "1.3.2",
+      "version": "1.4.0",
       "dependencies": [
         "checked_yaml",
         "json_annotation",
@@ -774,16 +778,6 @@
       ]
     },
     {
-      "name": "built_value",
-      "version": "8.12.6",
-      "dependencies": [
-        "built_collection",
-        "collection",
-        "fixnum",
-        "meta"
-      ]
-    },
-    {
       "name": "build_daemon",
       "version": "4.1.3",
       "dependencies": [
@@ -802,27 +796,14 @@
       ]
     },
     {
-      "name": "web",
-      "version": "1.1.1",
+      "name": "term_glyph",
+      "version": "1.2.2",
       "dependencies": []
     },
     {
-      "name": "http_parser",
-      "version": "4.1.2",
-      "dependencies": [
-        "collection",
-        "source_span",
-        "string_scanner",
-        "typed_data"
-      ]
-    },
-    {
-      "name": "_fe_analyzer_shared",
-      "version": "100.0.0",
-      "dependencies": [
-        "meta",
-        "source_span"
-      ]
+      "name": "fixnum",
+      "version": "1.1.1",
+      "dependencies": []
     },
     {
       "name": "petitparser",
@@ -897,11 +878,6 @@
       ]
     },
     {
-      "name": "term_glyph",
-      "version": "1.2.2",
-      "dependencies": []
-    },
-    {
       "name": "cli_config",
       "version": "0.2.0",
       "dependencies": [
@@ -917,19 +893,51 @@
       ]
     },
     {
-      "name": "fixnum",
-      "version": "1.1.1",
-      "dependencies": []
+      "name": "cli_launcher",
+      "version": "0.3.4+1",
+      "dependencies": [
+        "path",
+        "yaml"
+      ]
     },
     {
-      "name": "meta",
-      "version": "1.19.0",
-      "dependencies": []
+      "name": "analyzer",
+      "version": "14.7.0",
+      "dependencies": [
+        "_fe_analyzer_shared",
+        "collection",
+        "convert",
+        "crypto",
+        "glob",
+        "meta",
+        "package_config",
+        "path",
+        "pub_semver",
+        "source_span",
+        "watcher",
+        "yaml"
+      ]
     },
     {
-      "name": "vector_math",
-      "version": "2.4.3",
-      "dependencies": []
+      "name": "_fe_analyzer_shared",
+      "version": "111.0.0",
+      "dependencies": [
+        "meta"
+      ]
+    },
+    {
+      "name": "dart_style",
+      "version": "3.1.14",
+      "dependencies": [
+        "analyzer",
+        "args",
+        "collection",
+        "package_config",
+        "path",
+        "pub_semver",
+        "source_span",
+        "yaml"
+      ]
     }
   ],
   "configVersion": 1
