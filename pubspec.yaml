@@ -12,4 +12,4 @@ workspace:
   - template_string
 
 dev_dependencies:
-  melos: ^8.2.2
+  melos: ^8.10.2
